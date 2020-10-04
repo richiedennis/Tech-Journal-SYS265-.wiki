@@ -37,4 +37,5 @@ This is a tutorial for setting up Ubuntu 18.0
 **Add a sudo user**
 * Run the following commands (my name is richard, make yours whatever you want)
 > sudo adduser richard
+
 > sudo usermod -aG sudo richard
