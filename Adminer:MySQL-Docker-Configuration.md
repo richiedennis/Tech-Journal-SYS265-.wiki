@@ -1,3 +1,7 @@
+Prerequisites: 
+* Have a system that is connected to the internet with a proper hostname, etc. 
+* Docker and docker-compose should be installed
+
 1. Create an empty directory. Name it whatever you please.
 2. CD into said directory.
 3. Create a file called _docker-compose.yml_ for the Adminer and MYSQL services and populate with the following (The MYSQL credentials can be whatever you want):
