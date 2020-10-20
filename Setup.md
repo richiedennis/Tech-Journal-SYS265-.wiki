@@ -1,4 +1,3 @@
-You should clearly document the commands used to install ansible on your controller, prepare windows for automation, as well as upload and link your various ansible specific configuration files and playbooks used in the course of this lab.
 Downloading ansible on Ubuntu:
 1. Ansible can be installed on Ubuntu 18.04 with the following series of commands:
 * sudo apt-add-repository ppa:ansible/ansible
